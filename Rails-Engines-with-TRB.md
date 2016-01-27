@@ -1,0 +1,1 @@
+Example: https://gist.github.com/erikaxel/9f4cec27672bf3cbf4f6#file-engine-rb-L10 This might be extracted into trailblazer-rails directly at one point.
